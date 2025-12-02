@@ -1,23 +1,23 @@
-The project includes a CI workflow:
+### The project includes a CI workflow:
 
-File: .github/workflows/run-selenium.yml
+File: `.github/workflows/run-selenium.yml`
 
-Pipeline tasks:
+### Pipeline tasks:
 
-sets up Python 3.13
+* sets up Python 3.13
 
-installs dependencies
+* installs dependencies
 
-configures Firefox + Selenium
+* configures Firefox + Selenium
 
-runs scraper in headless mode
+* runs scraper in headless mode
 
-optionally uploads results as artifacts
+* optionally uploads results as artifacts
 
-Can be extended for:
+### Can be extended for:
 
-cron jobs
+* cron jobs
 
-notifications
+* notifications
 
-automated data exports
+* automated data exports
