@@ -1,18 +1,18 @@
-Main Script: extract_data.py
+Main Script: `extract_data.py`
 
 The main orchestration script.
 It:
 
-loads category URLs
+* loads category URLs
 
-navigates pages
+* navigates pages
 
-extracts product data
+* extracts product data
 
-downloads images
+* downloads images
 
-generates Excel files
+* generates Excel files
 
-Run command:
+_**Run command:**_
 
-python scripts/extract_data.py
+`python scripts/extract_data.py`
