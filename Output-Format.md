@@ -12,7 +12,6 @@
 <p data-start="1496" data-end="1516"><strong data-start="1496" data-end="1516">Excel structure:</strong></p>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Name | Description | Image1 | Image2 | Price | URL
--- | -- | -- | -- | -- | --
 
 
 </div></div><!--EndFragment-->
