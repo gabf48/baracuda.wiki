@@ -1,15 +1,15 @@
-Python 3.13+
+* Python 3.13+
 
-Selenium WebDriver
+* Selenium WebDriver
 
-openpyxl (Excel generation)
+* openpyxl (Excel generation)
 
-Requests (image downloading)
+* Requests (image downloading)
 
-Firefox + GeckoDriver
+* Firefox + GeckoDriver
 
-pytest (optional)
+* pytest (optional)
 
-GitHub Actions (CI workflow already included)
+* GitHub Actions (CI workflow already included)
 
-File: requirements.txt
+File: `requirements.txt`
