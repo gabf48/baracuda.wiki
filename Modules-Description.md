@@ -1,55 +1,55 @@
 6.1 browser_utils.py
 
-Responsible for:
+**Responsible for:**
 
-WebDriver setup
+* WebDriver setup
 
-headless mode configuration
+* headless mode configuration
 
-timeouts
+* timeouts
 
 6.2 base_page.py
 
-Contains reusable actions such as:
+**Contains reusable actions such as:**
 
-find_element / find_elements
+* find_element / find_elements
 
-click
+* click
 
-scroll
+* scroll
 
-smart wait utilities
+* smart wait utilities
 
 6.3 pagination.py
 
-Handles:
+**Handles:**
 
-detecting next/previous buttons
+* detecting next/previous buttons
 
-navigating pages
+* navigating pages
 
-checking for the last page
+* checking for the last page
 
 6.4 product_page.py
 
-Extracts product-level data:
+**Extracts product-level data:**
 
-name
+* name
 
-description
+* description
 
-image URLs
+* image URLs
 
-price
+* price
 
-specifications (if available)
+* specifications (if available)
 
 6.5 excel_writer.py
 
-Handles:
+**Handles:**
 
-generating Excel files per category
+* generating Excel files per category
 
-adding rows
+* adding rows
 
-handling multiple sheets
+* handling multiple sheets
